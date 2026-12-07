@@ -80,7 +80,7 @@ gunicorn==27.0.1
 django-impersonate==1.9.4
 django-smtp-ssl==1.0
 cffi==2.1.0 # cryptography
-cryptography==50.0.0  # pyOpenSSL
+cryptography==51.0.1  # pyOpenSSL
 
 ctlsettings==0.4.3
 
